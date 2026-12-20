@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:potion"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:diamond"
+  },
+  {
+   "item": "minecraft:diamond"
+  },
+  {
+   "item": "minecraft:diamond"
+  }
+ ],
+ "result": {
+  "id": "elementmagic:mana_potion_epic",
+  "count": 1
+ }
+}

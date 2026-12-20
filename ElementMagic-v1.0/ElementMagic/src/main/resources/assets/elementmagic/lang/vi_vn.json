@@ -1,0 +1,14 @@
+{
+ "key.categories.elementmagic": "Ma Pháp Nguyên Tố",
+ "key.elementmagic.skill1": "Chiêu 1",
+ "key.elementmagic.skill2": "Chiêu 2",
+ "key.elementmagic.skill3": "Chiêu 3",
+ "key.elementmagic.skill4": "Chiêu 4 (Vùng)",
+ "key.elementmagic.skill5": "Chiêu 5 (Đặc biệt)",
+ "key.elementmagic.skill6": "Chiêu 6 (chỉ hệ Lôi)",
+ "item.elementmagic.mana_potion_common": "Thuốc hồi mana (Phổ thông)",
+ "item.elementmagic.mana_potion_rare": "Thuốc hồi mana (Hiếm)",
+ "item.elementmagic.mana_potion_epic": "Thuốc hồi mana (Sử thi)",
+ "item.elementmagic.mana_potion_legendary": "Thuốc hồi mana (Huyền thoại)",
+ "item.elementmagic.mana_potion_supreme": "Thuốc hồi mana (Vô địch)"
+}

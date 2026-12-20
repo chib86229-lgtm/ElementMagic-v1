@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:potion"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  }
+ ],
+ "result": {
+  "id": "elementmagic:mana_potion_legendary",
+  "count": 1
+ }
+}

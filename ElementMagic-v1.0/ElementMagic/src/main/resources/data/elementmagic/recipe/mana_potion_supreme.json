@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:potion"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  },
+  {
+   "item": "minecraft:ancient_debris"
+  },
+  {
+   "item": "minecraft:ancient_debris"
+  },
+  {
+   "item": "minecraft:ancient_debris"
+  }
+ ],
+ "result": {
+  "id": "elementmagic:mana_potion_supreme",
+  "count": 1
+ }
+}
